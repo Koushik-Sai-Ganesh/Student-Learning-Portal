@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>StudentHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <h1 id="title">Welcome to StudentHub</h1>
+
+        <p>
+            StudentHub helps students learn, collaborate, and grow.
+        </p>
+
+        <button id="themeBtn">
+            Dark / Light Mode
+        </button>
+
+    </header>
+
+    <br>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a> 
+        <a href="#">Courses</a>
+        <a href="#">Contact</a> 
+        <a href="#">Profile</a>
+    </nav>
+
+    <!-- Main Layout -->
+    <main class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Menu</h2>
+
+            <ul>
+                <li>Dashboard</li>
+                <li>Courses</li>
+                <li>Notes</li>
+                <li>Tasks</li>
+                <li>Profile</li>
+                <li>Settings</li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <div class="content">
+
+            <!-- Search Courses -->
+            <section>
+
+                <h2>Search Courses</h2>
+
+                <input type="search"
+                    placeholder="Search courses...">
+
+            </section>
+
+            <!-- Welcome Student -->
+            <section>
+
+                <h2>Welcome Student</h2>
+
+                <input type="text"
+                    id="studentName"
+                    placeholder="Enter your name">
+
+                <br><br>
+
+                <button id="welcomeBtn">
+                    Show Welcome
+                </button>
+
+                <p id="welcomeMessage">
+                    Welcome to StudentHub Mr/Mrs
+                </p>
+
+            </section>
+
+            <!-- Favorite Course -->
+            <section>
+
+                <h2>Your Favorite Course?</h2>
+
+                <input type="text"
+                    id="favoriteCourse"
+                    placeholder="Enter your favorite course">
+
+                <button onclick="showFavoriteCourse()">
+                    Submit
+                </button>
+
+                <p id="favoriteCourseMessage"></p>
+
+            </section>
+
+            <!-- Total Marks -->
+            <section>
+
+                <h2>Total Marks</h2>
+
+                <input type="number"
+                    id="javaMarks"
+                    placeholder="Java Marks">
+
+                <input type="number"
+                    id="dsaMarks"
+                    placeholder="DSA Marks">
+
+                <input type="number"
+                    id="webMarks"
+                    placeholder="Web Marks">
+
+                <button onclick="calculateTotal()">
+                    Calculate Total
+                </button>
+
+                <p id="totalMarksMessage"></p>
+
+            </section>
+
+            <!-- Task Manager -->
+            <section>
+
+                <h2>Task Manager</h2>
+
+                <input type="text"
+                    id="taskInput"
+                    placeholder="Enter new task">
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+                <ul id="taskList">
+                    <li>Complete HTML</li>
+                    <li>Learn CSS</li>
+                </ul>
+
+            </section>
+
+            <!-- Search Student -->
+            <section>
+
+    <h2>Search Student</h2>
+
+    <input
+        type="text"
+        id="searchStudent"
+        placeholder="Enter student name">
+
+</section>
+
+            <!-- Statistics -->
+            <section>
+
+                <h2>Statistics</h2>
+
+                <div class="stats">
+
+                    <div class="stat-card">
+                        <h3>250+</h3>
+                        <p>Students</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>15</h3>
+                        <p>Courses</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>42</h3>
+                        <p>Assignments</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>8</h3>
+                        <p>Events</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Announcement -->
+            <section>
+
+                <h2 id="announcement">
+                    No Announcements
+                </h2>
+
+                <button onclick="showAnnouncement()">
+                    Show Announcement
+                </button>
+
+            </section>
+
+
+            <section>
+
+<h2>Character Counter</h2>
+
+<textarea
+id="message"
+rows="5"
+cols="40">
+</textarea>
+
+<p id="count">
+Characters : 0
+</p>
+
+</section>
+            <!-- Highlight Course -->
+            <section>
+
+                <h2 id="courseTitle">
+                    Java Programming
+                </h2>
+
+                <button onclick="highlightCourse()">
+                    Highlight Course
+                </button>
+
+            </section>
+
+            <!-- Courses -->
+            <section>
+
+                <h2>Courses</h2>
+
+                <ul>
+                    <li>Java Programming</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Web Development</li>
+                </ul>
+
+            </section>
+
+            <!-- Notes -->
+            <section>
+
+                <h2>Notes</h2>
+
+                <ul>
+                    <li>Java Notes</li>
+                    <li>DSA Notes</li>
+                    <li>Web Development Notes</li>
+                </ul>
+
+            </section>
+
+            <!-- Tasks -->
+            <section>
+
+                <h2>Tasks</h2>
+
+                <ul>
+                    <li>Complete Java Assignment</li>
+                    <li>Review DSA Concepts</li>
+                    <li>Build a Responsive Website</li>
+                </ul>
+
+            </section>
+
+            <!-- Dashboard -->
+            <section>
+
+                <h2>Student Dashboard</h2>
+
+                <div class="dashboard">
+
+                    <div class="dashboard-card">
+                        Total Students: 250
+                    </div>
+
+                    <div class="dashboard-card">
+                        Courses: 15
+                    </div>
+
+                    <div class="dashboard-card">
+                        Assignments: 42
+                    </div>
+
+                    <div class="dashboard-card">
+                        Events: 8
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Popular Courses -->
+            <section>
+
+                <h2>Popular Courses</h2>
+
+                <div class="course-container">
+
+                    <div class="course-card">Java</div>
+                    <div class="course-card">DSA</div>
+                    <div class="course-card">HTML</div>
+                    <div class="course-card">CSS</div>
+                    <div class="course-card">JavaScript</div>
+
+                    <div class="course-card special-card">
+                        Full Stack Development
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Student Registration -->
+            <section>
+
+                <h2>Student Registration</h2>
+
+                <input type="text"
+                    id="studentNameInput"
+                    placeholder="Enter Name">
+
+                <br><br>
+
+                <input type="text"
+                    id="studentBranchInput"
+                    placeholder="Enter Branch">
+
+                <br><br>
+
+                <input type="number"
+                    id="studentCgpaInput"
+                    placeholder="Enter CGPA">
+
+                <br><br>
+
+                <button id="registerBtn">
+                    Register Student
+                </button>
+
+            </section>
+
+
+<section>
+
+    <h2>Student Controls</h2>
+
+    <button onclick="sortByName()">
+        Sort Name (A-Z)
+    </button>
+
+    <button onclick="sortByCgpa()">
+        Sort CGPA
+    </button>
+
+    <button onclick="clearStudents()">
+        Clear All
+    </button>
+
+</section>
+            <!-- Registered Students -->
+            <section>
+
+                <h2>Registered Students</h2>
+
+                <ul id="studentList"></ul>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 StudentHub</p>
+
+        <p>
+            Learn • Build • Grow
+        </p>
+
+    </footer>
+
+    <script src="../java script/script.js"></script>
+    
+</body>
+
+</html>
